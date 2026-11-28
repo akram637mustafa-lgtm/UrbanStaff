@@ -27,7 +27,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -o UrbanStaff_Android_Source_MVP_v2.zip -d appsrc
+          unzip -o UrbanStaff_Android_Source_MVP_v3_FIXED.zip -d appsrc
 
       - name: Build APK
         working-directory: appsrc
